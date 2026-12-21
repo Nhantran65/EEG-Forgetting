@@ -1,0 +1,14 @@
+topic: journal
+items:
+  - name: Motor
+    description: Search primary neuroscience evidence and adversarial controls for motor imagery versus execution lateralization and EEG reliance drift after continual adaptation.
+  - name: Prior
+    description: Search closest published and preprint work on continual EEG explanation drift, EEG attribution validity and offline alignment. Identify novelty threats and decisive experiments.
+  - name: Datasets
+    description: Verify public independent motor EEG replication cohorts with repeated sessions or runs, labels, cue timings, access, licenses, confounds and pretraining contamination risk for CBraMod.
+  - name: Venues
+    description: Verify Q1 neuroscience venue fit, ranking system category year and conference extension policies for NeuroImage, Imaging Neuroscience, Journal of Neural Engineering and alternatives. Distinguish binding rules from estimates.
+execution:
+  items_per_agent: 1
+  batch_size: 4
+  output_dir: journal/results

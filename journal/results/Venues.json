@@ -1,0 +1,165 @@
+{
+  "question": "Which neuroscience or neuroimaging journal is the best Q1 target for an expanded REED-EEG study, and what are the binding rules for a manuscript that extends the existing conference-style or preprint paper?",
+  "sources": [
+    {
+      "title": "NeuroImage journal description and Guide for Authors entry",
+      "year": 2026,
+      "url": "https://shop.elsevier.com/journals/neuroimage/1053-8119",
+      "supported_finding": "NeuroImage covers important developments in understanding brain function, structure and organization using neuroimaging modalities, together with advances in imaging and analysis methodology. It accepts original research, reviews, methods, models/resources and emerging or controversial issues. NeuroImage: Reports explicitly considers replication, confirmatory research and null findings.",
+      "limitations": "This is the publisher scope page, not a guarantee that an EEG continual-learning paper will pass editorial significance screening. It does not establish a permanent quartile.",
+      "publication_status": "Official publisher page"
+    },
+    {
+      "title": "JCR 2024 journal quartile table, NeuroImage",
+      "year": 2024,
+      "url": "https://uefiscdi.gov.ro/resource-861733-JCR.iunie.2024.pdf#page=1248",
+      "supported_finding": "The Web of Science SCIE table lists NeuroImage, ISSN 1053-8119, as Q1 by both JIF and AIS in Neuroimaging and as Q1 by both metrics in Neurosciences.",
+      "limitations": "This is a publicly mirrored JCR 2024 export rather than the Clarivate interface. Quartiles are category- and metric-specific and can change each release.",
+      "publication_status": "Public institutional mirror of a JCR 2024 table"
+    },
+    {
+      "title": "NeuroImage SJR journal profile",
+      "year": 2024,
+      "url": "https://www.scimagojr.com/journalsearch.php?clean=0&q=17495&tip=sid",
+      "supported_finding": "SCImago reports NeuroImage as Q1 in its listed subject categories for 2024, independently supporting a Q1 claim under the Scopus/SJR system.",
+      "limitations": "SCImago quartile is not the same as a Clarivate JIF quartile. Results can differ by category and year.",
+      "publication_status": "SCImago journal-ranking record"
+    },
+    {
+      "title": "Imaging Neuroscience opening editorial",
+      "year": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12007542/",
+      "supported_finding": "Imaging Neuroscience was launched by the former NeuroImage editorial teams at MIT Press. It covers brain imaging and brain-function research, encourages open data and code, and accepts Registered Reports through two stages in which rationale and methods are assessed before data collection.",
+      "limitations": "This is an editorial and does not determine current indexing or quartile. The launch-era Registered Report route should be checked with the journal or PCI RR.",
+      "publication_status": "Peer-reviewed journal editorial, open full text"
+    },
+    {
+      "title": "Imaging Neuroscience SCImago journal profile",
+      "year": 2025,
+      "url": "https://www.scimagojr.com/journalsearch.php?clean=0&q=21101264312&tip=sid",
+      "supported_finding": "SCImago lists Imaging Neuroscience in Neuroscience miscellaneous as Q2 for 2025. The profile confirms original research, reviews, theoretical models, data resources, software toolboxes, technical notes and controversial positions, with encouragement to share data and code.",
+      "limitations": "It is a young journal with coverage beginning in 2023. It is not evidence of JCR 2024 Q1 status, so a strict current JCR-Q1 claim would be unsafe.",
+      "publication_status": "SCImago journal-ranking record"
+    },
+    {
+      "title": "Journal of Neural Engineering author guidelines",
+      "year": 2026,
+      "url": "https://publishingsupport.iopscience.iop.org/journals/journal-of-neural-engineering/",
+      "supported_finding": "JNE is an interdisciplinary forum bridging neuroscience, neurobiology and engineering. IOP requires original, scientifically rigorous work with sound motivation that has not been published or submitted elsewhere. This scope strongly fits a continual EEG or BCI methods paper.",
+      "limitations": "The scope page does not make JNE Q1 in Neurosciences. Scope fit must not be reported as a ranking claim.",
+      "publication_status": "Official publisher author-guideline page"
+    },
+    {
+      "title": "JCR 2024 journal quartile table, Journal of Neural Engineering",
+      "year": 2024,
+      "url": "https://uefiscdi.gov.ro/resource-861733-JCR.iunie.2024.pdf#page=1248",
+      "supported_finding": "The JCR table lists Journal of Neural Engineering, ISSN 1741-2560, as Q2 in Neurosciences by JIF and AIS. It is Q2 by JIF in Biomedical Engineering, while its AIS quartile there is Q1.",
+      "limitations": "The source is a public mirror of the JCR export. Calling JNE a Q1 Neurosciences journal would be misleading.",
+      "publication_status": "Public institutional mirror of a JCR 2024 table"
+    },
+    {
+      "title": "Human Brain Mapping author information",
+      "year": 2026,
+      "url": "https://onlinelibrary.wiley.com/page/journal/10970193/homepage/forauthors.html",
+      "supported_finding": "Human Brain Mapping is a relevant open-access neuroimaging venue. Its author page states that valid authorship changes require agreement from all authors, relevant for a single-principal-author submission.",
+      "limitations": "The author page does not establish a quartile or an EEG-specific acceptance threshold.",
+      "publication_status": "Official publisher author page"
+    },
+    {
+      "title": "JCR 2024 journal quartile table, Human Brain Mapping",
+      "year": 2024,
+      "url": "https://uefiscdi.gov.ro/resource-861733-JCR.iunie.2024.pdf#page=1248",
+      "supported_finding": "The JCR table lists Human Brain Mapping as Q1 in Neuroimaging by JIF and AIS. In Neurosciences it is Q2 by JIF and Q1 by AIS.",
+      "limitations": "The journal does not have the same Q1 result under every category or metric. The paper must foreground human brain mapping and generalizable neuroimaging methodology.",
+      "publication_status": "Public institutional mirror of a JCR 2024 table"
+    },
+    {
+      "title": "Elsevier policy on multiple, duplicate and concurrent publication",
+      "year": 2026,
+      "url": "https://www.elsevier.com/editor/perk/multiple-duplicate-concurrent-publication-simultaneous-submission",
+      "supported_finding": "Elsevier requires original submissions and treats literal, partial-substantial and paraphrased duplication as possible duplicate publication. Prior conference or related publication must be disclosed, and republication requires editorial agreement and a prominent citation or notice when allowed.",
+      "limitations": "This is a general Elsevier policy, not a NeuroImage-specific numerical threshold. It does not define a universal 30 percent similarity rule.",
+      "publication_status": "Official publisher/editor policy"
+    },
+    {
+      "title": "IOP guidance for expanding a conference proceedings article",
+      "year": 2026,
+      "url": "https://publishingsupport.iopscience.iop.org/questions/expanding-a-cs-proceedings-article-for-journal-publication/",
+      "supported_finding": "IOP expects at least 30 percent new and original material beyond a formally published proceedings paper, plus a different title and abstract, full disclosure and DOI citation, a summary of added contributions, and a cover letter identifying new material. The submission must be archival and reproducible.",
+      "limitations": "This is binding for the IOP policy route and is not a universal rule for NeuroImage, Imaging Neuroscience or Wiley. The 30 percent figure is a practical IOP expectation, not a validated measure of scientific novelty.",
+      "publication_status": "Official IOP Publishing policy"
+    }
+  ],
+  "synthesis": "The safest strict-Q1 target is NeuroImage. It has a direct EEG/neuroimaging-methodology scope and is Q1 in the 2024 JCR Neurosciences and Neuroimaging categories and in the 2024 SCImago record. Human Brain Mapping is a credible second target and is Q1 in JCR Neuroimaging and by AIS in Neurosciences, but Q2 by Neurosciences JIF, so the ranking must name category and metric. Imaging Neuroscience is an excellent conceptual fit and supports open science, replication-style work and Registered Reports, but its current SCImago Neuroscience record is Q2 in 2025 and no JCR 2024 quartile was confirmed in the reviewed sources. JNE is the strongest engineering and BCI fit, but its JCR 2024 Neurosciences result is Q2. It is a scope fallback rather than a strict Q1 target.\n\nThe existing REED-EEG result is a useful pilot but is not yet a sufficiently strong NeuroImage journal study because the PED scale has only two BCI and four High-Gamma validation participants and one main backbone. A defensible extension should make a new study-level claim: whether explanation drift replicates across independent motor EEG cohorts and whether it reflects task-generalization, cue timing or a model artifact. This changes the scientific unit and makes the journal paper substantially different from the current conference-style report.\n\nThe 30 percent target is an editorial risk-control target, not a guarantee. IOP explicitly asks for at least 30 percent new material for qualifying conference extensions. Elsevier does not set a percentage and instead asks whether the new paper adds to the published record. If the current papers artifact is only a repository or preprint, there may be no formal prior-publication bar, but the new manuscript should still disclose it and avoid copying its abstract, prose, figures, table layout and headline result structure.",
+  "recommendation": {
+    "venue_order": [
+      {
+        "venue": "NeuroImage",
+        "rank_status": "Q1 by 2024 JCR JIF and AIS in Neuroimaging and Neurosciences, and Q1 in 2024 SCImago",
+        "fit": "Best target if the extension adds independent motor replication, neurophysiology-grounded controls and a general neuroimaging-method contribution",
+        "risk": "High editorial bar for human-brain significance, with current validation N small"
+      },
+      {
+        "venue": "Human Brain Mapping",
+        "rank_status": "Q1 in 2024 JCR Neuroimaging and by AIS in Neurosciences, Q2 by Neurosciences JIF",
+        "fit": "Good alternative for a generalizable human EEG brain-mapping and reliability-method paper",
+        "risk": "Must emphasize human brain mapping and cross-cohort generalization, not only engineering"
+      },
+      {
+        "venue": "Imaging Neuroscience",
+        "rank_status": "Q2 in 2025 SCImago Neuroscience; no JCR 2024 quartile confirmed",
+        "fit": "Strong open-science and Registered Report fit for an independently replicated study",
+        "risk": "Does not satisfy a strict current JCR-Q1 requirement based on reviewed evidence"
+      },
+      {
+        "venue": "Journal of Neural Engineering",
+        "rank_status": "Q2 in 2024 JCR Neurosciences and Biomedical Engineering by JIF, Q1 only by Biomedical Engineering AIS",
+        "fit": "Best engineering fallback for a method/protocol and BCI-focused extension",
+        "risk": "Do not call it a Q1 Neurosciences journal"
+      }
+    ],
+    "journal_extension_design": {
+      "primary_question": "Does channel-frequency explanation drift after continual adaptation replicate across independent motor EEG cohorts, and is it reduced by EWC or DER++ when evaluated on held-out participants and sessions?",
+      "new_experiments": [
+        "Run preregistered external validation on PhysioNet EEGMMI or another independent motor cohort with participant-held-out sessions. Use the same frozen CBraMod checkpoint and attribution code, then independently re-estimate reliability and faithfulness gates.",
+        "Add cue-locked controls comparing pre-cue baseline, task interval and post-cue interval. Test whether drift is concentrated in task-relevant event-related spectral perturbations rather than cue or edge artifacts.",
+        "Add a cross-task transfer matrix with motor imagery and execution as related but distinct tasks. Test asymmetry for imagery-to-execution versus execution-to-imagery and whether it predicts cross-task generalization.",
+        "Add representation-level and input-level negative controls: frozen-backbone head-only adaptation, shuffled-label adaptation, phase-scrambled EEG, channel permutation and matched-loss random weight noise.",
+        "Add multiple post-stage checkpoints and seeds. Gate at each checkpoint or report gate sensitivity, so the conclusion is not based on one representative seed-42 gate.",
+        "Add participant-level hierarchical inference using cross-fitting or nested validation for gate selection, participant and session bootstrap, and out-of-distribution session calibration.",
+        "Add an intervention test by protecting, masking or regularizing top reliance cells. If preservation changes old-task performance or transfer, PED has behavioral relevance beyond attribution geometry."
+      ],
+      "new_figures": [
+        "Figure 1: preregistered causal diagram and timeline showing task stages, held-out participants and sessions, cue windows and attribution gates.",
+        "Figure 2: external-cohort replication forest plot of subject-level PED, relative forgetting and cross-session generalization.",
+        "Figure 3: channel-by-frequency drift maps separated into pre-cue, task-locked and post-cue windows with scalp topographies and confidence intervals.",
+        "Figure 4: transfer-asymmetry matrix for imagery and execution orders with performance, PED and calibration.",
+        "Figure 5: negative-control panel showing phase-scramble, channel-permutation, shuffled-label and head-only null distributions against observed PED.",
+        "Figure 6: checkpoint trajectories linking PED to old-task performance, new-task performance and out-of-distribution session performance."
+      ],
+      "overlap_control": [
+        "Make external-cohort replication and cross-session generalization the journal primary outcomes, not the existing BCI-after-High-Gamma example.",
+        "Use a new title, abstract, hypotheses, figure grammar and table structure. Do not reuse the existing abstract, Introduction paragraphs, Fig. 1-3 layouts or Table II.",
+        "Keep the original results as a cited pilot or internal-development dataset. Put old headline numbers in a compact comparison table and make new-cohort numbers primary.",
+        "Target less than 30 percent text similarity and zero duplicated figure panels unless prior-panel reuse is explicitly labeled and permitted. Measure text, figures, tables and data cells separately, then review manually.",
+        "Disclose the repository artifact and any conference or preprint version in the cover letter. If a formal proceedings paper exists, include a side-by-side contribution table and the new-material statement required by the target publisher."
+      ]
+    }
+  },
+  "risks": [
+    "Q1 labels are time-dependent and category-dependent. Verify the target institution ranking source immediately before submission.",
+    "A percentage similarity threshold cannot establish scientific originality. Editors can reject low-similarity work that reuses the same data and conclusions.",
+    "External motor cohorts differ in montage, cue timing, preprocessing and task definitions. Prespecify harmonization and failure interpretation.",
+    "The current PED scale has small validation N. The journal extension needs more participants, nested gate selection and clustered inference.",
+    "CBraMod pretraining data provenance may overlap with candidate cohorts. Check and document contamination before calling a cohort external.",
+    "A single-author manuscript is acceptable only when the researcher performed the work and declarations are truthful.",
+    "[uncertain] Current 2026 JCR quartiles beyond the public 2024 table",
+    "[uncertain] Imaging Neuroscience current Web of Science indexing and quartile",
+    "[uncertain] NeuroImage and Human Brain Mapping journal-specific numerical threshold for conference-paper extension",
+    "[uncertain] CBraMod pretraining-data overlap with each proposed external motor EEG cohort",
+    "[uncertain] Target institution definition of Q1 when JIF, AIS and SJR categories disagree"
+  ],
+  "uncertain": [
+    "risks"
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "question": "Which published ideas are closest to REED-EEG, what novelty threats must a journal extension address, and which experiments would make a genuinely distinct neuroscience contribution? The scope is limited to continual-learning explanation drift, validation of EEG attributions, and comparison with offline or biologically informed references.",
+  "sources": [
+    {
+      "title": "Drifting explanations in continual learning",
+      "authors": "Andrea Cossu, Francesco Spinnato, Riccardo Guidotti, Davide Bacciu",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.neucom.2024.127960",
+      "direct_open_copy": "https://iris.cnr.it/bitstream/20.500.14243/543222/1/Spinnato-Guidotti%20e%20al_Neurocomputing%202024.pdf",
+      "publication_status": "Published open-access research article in Neurocomputing, volume 597, article 127960.",
+      "exact_supported_finding": "CLEX compares explanations from a continual model with an offline model trained on the union of experiences. The paper uses GradientSHAP and DeepLIFT and defines Explanation Drift and a pooled variant. It reports that models with similar accuracy can produce different explanations, replay can improve alignment to the offline model, and naive fine-tuning can produce degenerate explanations.",
+      "limitations_for_REED_EEG": "The experiments are class-incremental image and sequence benchmarks, not EEG and not heterogeneous task-aware EEG foundation-model adaptation. The offline model is treated as the correct reference, although the paper explicitly says it is unavailable during continual learning. ED compares mainly to that reference and does not provide REED-EEG's fit/gate faithfulness screen or split-noise correction. Therefore the existence of CLEX makes an offline-alignment experiment mandatory for a journal extension, while channel-frequency spectral PED and held-out deletion remain distinct.",
+      "implication": "A journal paper cannot claim that explanation drift in continual learning is new in general. It can claim a reliability-gated, channel-frequency, subject-level EEG extension only after including an offline joint reference as a secondary analysis and explaining why offline alignment differs from immediate cross-checkpoint drift."
+    },
+    {
+      "title": "Is Our Continual Learner Reliable? Investigating Its Decision Attribution Stability through SHAP Value Consistency",
+      "authors": "Yusong Cai, Shimou Ling, Liang Zhang, Lili Pan, Hongliang Li",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/CVPRW63382.2024.00566",
+      "direct_open_copy": "https://openaccess.thecvf.com/content/CVPR2024W/JRDB/papers/Cai_Is_Our_Continual_Learner_Reliable_Investigating_Its_Decision_Attribution_Stability_CVPRW_2024_paper.pdf",
+      "publication_status": "Published CVPR 2024 Workshop paper, pages 5568-5575.",
+      "exact_supported_finding": "The authors define SHAP value consistency, SHAPC-Mean and SHAPC-Var to measure changes in decision attribution for the same sample across sequential tasks. On Split CIFAR-10, CIFAR-100 and TinyImageNet, their method shows that similar conventional accuracy and forgetting can accompany different attribution stability. They report sensitivity checks at 10%, 30% and 50% SHAP thresholds.",
+      "limitations_for_REED_EEG": "The benchmark is image-only, uses SHAP masks and thresholded feature regions, and does not test EEG spectral perturbation, physiologically admissible interventions, attribution faithfulness, or participant-level split variability. It is therefore a direct novelty threat to a broad claim that REED-EEG is the first continual attribution-stability metric, but not to a narrowly framed EEG protocol.",
+      "implication": "Add SHAPC-like stability summaries as a sensitivity analysis, or explicitly compare them with PED and show why signed spectral occlusion plus within-checkpoint noise correction answers a different question. Report threshold and map-resolution sensitivity rather than one fixed top-cell fraction."
+    },
+    {
+      "title": "An empirical comparison of deep learning explainability approaches for EEG using simulated ground truth",
+      "authors": "Akshay Sujatha Ravindran, Jose Contreras-Vidal",
+      "year": 2023,
+      "url": "https://doi.org/10.1038/s41598-023-43871-8",
+      "direct_open_copy": "https://www.nature.com/articles/s41598-023-43871-8",
+      "publication_status": "Published open-access research article in Scientific Reports 13, article 17709.",
+      "exact_supported_finding": "The study compares twelve EEG deep-learning explanation approaches against simulated spatial, temporal and spectral ground truth. Several popular methods, including saliency, remain similar after model-weight or label randomization and therefore are not model- or label-specific. DeepLift, Input x Gradient and LRP are reported as accurate and robust across the tested attributes.",
+      "limitations_for_REED_EEG": "The ground truth is simulated and the study is not continual learning. Results concern method validity under a synthetic generator, not whether a real model's explanation changes after a task transition or whether a map has held-out predictive utility.",
+      "implication": "Use at least one independent explainer, preferably DeepLIFT or Integrated Gradients, on a subset of the journal matrix. Add model-randomization and label-randomization checks to the existing gate. Agreement across spectral occlusion and a gradient/reference method would make the PED claim less method-specific."
+    },
+    {
+      "title": "Towards best practice of interpreting deep learning models for EEG-based brain computer interfaces",
+      "authors": "Kumar et al.",
+      "year": 2023,
+      "url": "https://doi.org/10.3389/fncom.2023.1232925",
+      "direct_open_copy": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2023.1232925/full",
+      "publication_status": "Published open-access research article in Frontiers in Computational Neuroscience.",
+      "exact_supported_finding": "The paper proposes quantitative metrics for evaluating EEG-BCI interpretation methods and reports that some saliency explanations can fail to outperform randomly generated contribution maps. It distinguishes backpropagation and perturbation explanations and treats occlusion as a model-behavior test rather than a visual heatmap exercise.",
+      "limitations_for_REED_EEG": "It is a static BCI interpretation benchmark and does not study task transitions, continual learning, offline references, subject-level split noise, or a foundation model. Its metrics and tested architectures do not establish a universal EEG attribution ground truth.",
+      "implication": "A journal extension should keep the held-out random-mask comparison, add a second control based on phase-randomized or spectrally matched surrogate EEG, and avoid equating a reliable map with a neurophysiological mechanism. This paper supports framing the gate as necessary evidence, not proof of biological truth."
+    },
+    {
+      "title": "Benchmarking explanation methods for mental state decoding with deep learning models",
+      "authors": "Armin W. Thomas, Christopher Ré, Russell A. Poldrack",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.neuroimage.2023.120109",
+      "direct_open_copy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10258563/",
+      "publication_status": "Published research article in NeuroImage, volume 273, article 120109.",
+      "exact_supported_finding": "Across fMRI mental-state decoding data, the authors separate explanation faithfulness from alignment with independent empirical evidence. Highly faithful explanations can be less biologically aligned, and they recommend sensitivity analysis and reference-based attributions rather than assuming that a faithful model explanation is a neuroscientific explanation.",
+      "limitations_for_REED_EEG": "The data are fMRI rather than EEG, and the benchmark is static rather than continual. Independent biological evidence and GLM/meta-analysis maps are easier to define for fMRI than for a 22-channel scalp EEG task. The result still directly constrains the interpretation of any EEG reliance map.",
+      "implication": "For a neuroscience journal, add an explicit two-axis result: held-out behavioral/model faithfulness versus independent motor-physiology alignment. Use ERD/ERS or class-contrast maps as a predeclared external reference, and show that PED is not simply a change in biological plausibility."
+    },
+    {
+      "title": "Sanity Checks for Saliency Maps",
+      "authors": "Julius Adebayo, Justin Gilmer, Michael Muelly, Ian Goodfellow, Moritz Hardt, Been Kim",
+      "year": 2018,
+      "url": "https://proceedings.neurips.cc/paper/2018/hash/294a8ed24b1ad22ec2e7efea049b8737-Abstract.html",
+      "direct_open_copy": "https://arxiv.org/abs/1810.03292",
+      "publication_status": "Published NeurIPS 2018 paper, pages 9525-9536.",
+      "exact_supported_finding": "Randomizing model parameters or the data-generating labels can leave some visually appealing saliency maps largely unchanged. The paper argues that visual inspection alone is misleading and proposes model- and data-randomization sanity tests as necessary checks for model-specific explanations.",
+      "limitations_for_REED_EEG": "The original experiments are image classifiers and the tests are necessary conditions, not proof that an explanation is faithful or biologically meaningful. A later CVPR 2023 analysis also warns that randomization scores should not be used alone to rank explanation methods.",
+      "implication": "The journal extension should add EEG-specific parameter randomization, label permutation and a frozen-feature/random-head control. Use these as pass/fail sanity checks alongside deletion faithfulness, not as a replacement for the PED estimator."
+    },
+    {
+      "title": "Shortcomings of Top-Down Randomization-Based Sanity Checks for Evaluations of Deep Neural Network Explanations",
+      "authors": "Alexander Binder et al.",
+      "year": 2023,
+      "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Binder_Shortcomings_of_Top-Down_Randomization-Based_Sanity_Checks_for_Evaluations_of_Deep_CVPR_2023_paper.pdf",
+      "publication_status": "Published CVPR 2023 paper.",
+      "exact_supported_finding": "The paper shows that top-down model-randomization similarity scores can disagree with occlusion-based faithfulness and can be sensitive to noise in attribution maps. It recommends interpreting randomization as a binary sanity check rather than as a ranking of explanation methods, and warns against relying on any single evaluation criterion.",
+      "limitations_for_REED_EEG": "The analysis is general deep-learning attribution work rather than an EEG or continual-learning study. It does not provide an EEG-specific surrogate or a stage-wise drift estimator.",
+      "implication": "Use a triangulated validation panel in the extension: randomization, held-out top-versus-random deletion, explainer agreement and external motor-physiology alignment. Predefine a composite eligibility rule or report all axes separately rather than selecting a winner from one score."
+    },
+    {
+      "title": "CBraMod: A Criss-Cross Brain Foundation Model for EEG Decoding",
+      "authors": "Jiquan Wang et al.",
+      "year": 2025,
+      "url": "https://openreview.net/forum?id=NPNUHgHF2w",
+      "direct_open_copy": "https://arxiv.org/abs/2412.07236",
+      "publication_status": "Published as an ICLR 2025 conference paper.",
+      "exact_supported_finding": "CBraMod uses separate spatial and temporal attention paths and is pretrained by masked EEG reconstruction, then evaluated on up to ten downstream BCI tasks and twelve public datasets. This is the backbone used by REED-EEG.",
+      "limitations_for_REED_EEG": "The paper establishes downstream decoding generalization but does not evaluate continual task sequences, explanation drift, held-out attribution faithfulness, or whether attention/reliance is preserved after adaptation.",
+      "implication": "The extension should present the work as an evaluation of how a pretrained EEG foundation model changes its evidence under adaptation, and include at least one non-CBraMod baseline or frozen-backbone control to separate a generic continual-learning effect from CBraMod-specific behavior."
+    },
+    {
+      "title": "EvoBrain: Continual Learning of EEG Foundation Models Across Heterogeneous BCI Tasks",
+      "authors": "Yangxuan Zhou et al.",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.01767",
+      "direct_open_copy": "https://storage.prod.researchhub.com/uploads/papers/2026/06/03/2606.01767.pdf",
+      "publication_status": "2026 arXiv preprint; peer-review status was not established from the source.",
+      "exact_supported_finding": "EvoBrain studies continual adaptation of EEG foundation models across heterogeneous BCI tasks and reports performance-based comparisons across task orders and datasets. It makes cross-task EEG continual learning an active and direct neighboring benchmark.",
+      "limitations_for_REED_EEG": "The accessible record emphasizes predictive retention and heterogeneous task transfer rather than reliability-gated attribution drift. It is a preprint, and exact overlap with the final version or experiments should be checked before submission.",
+      "implication": "A journal extension must distinguish itself from a performance-only cross-task benchmark through prospective explanation-preservation intervention, independent attribution validation, and cross-session deployment tests. Cite EvoBrain and avoid claiming that heterogeneous EEG continual learning itself is novel."
+    }
+  ],
+  "synthesis": {
+    "novelty_threats": [
+      "General continual explanation drift is already established by CLEX and SHAPC. The defensible novelty is domain-specific and estimator-specific: signed channel-frequency occlusion, reliability and held-out faithfulness routing, split-adjusted subject-level PED, and EEG foundation-model transitions.",
+      "An offline joint model is an expected comparator in this literature. The current project has an exploratory joint alignment path but its strict gate failed for two of three seeds. A journal paper should either rerun a predeclared offline reference with adequate validation or explicitly state that the main claim is immediate checkpoint drift rather than deviation from an optimal offline solution.",
+      "Faithfulness and biological plausibility are different axes. NeuroImage's fMRI benchmark and EEG attribution comparisons make it unsafe to label the current maps neurophysiological explanations without an external motor-physiology analysis.",
+      "A single perturbation explainer and one top-cell control leave method and intervention dependence. A journal extension needs at least one independent explainer and one physiologically admissible surrogate or intervention.",
+      "The current benchmark has only three of six task permutations, two BCI validation participants and four High-Gamma validation participants for PED, and representative seed-42 gates. A Q1 neuroscience reviewer is likely to ask whether the result survives order completion, session-forward evaluation, participant expansion and gate reruns."
+    ],
+    "strongest_distinct_story": "Turn the diagnostic paper into a prospective intervention study: can a continual EEG learner retain an old task's predictive performance and its validated channel-frequency reliance when a new task arrives, and does explanation-preserving adaptation improve robustness to session, channel and spectral perturbations? This shifts the central claim from measuring drift to testing whether drift is controllable and behaviorally useful.",
+    "overlap_strategy": "Use a new title, new RQs, a different primary endpoint and new figures. Keep the conference paper's existing results as a preregistered diagnostic baseline and cite it, while making the journal primary results the intervention, external validation and cross-session robustness. A 30% similarity target cannot be guaranteed without the target journal's detector and comparison corpus, but a separate manuscript with newly written Introduction/Methods/Results and a majority of new figures and analyses is the appropriate route. Do not copy paragraphs, captions or the existing abstract.",
+    "prioritized_experiments": [
+      {
+        "priority": 1,
+        "name": "Reliance-preserving continual learning intervention",
+        "design": "Add a method that stores old-task signed channel-band maps or compact positive distributions and penalizes divergence on fixed old-task replay examples during new-task updates. Compare sequential fine-tuning, EWC, DER++, and the new method with identical current-task updates and a matched memory/compute budget. Use map targets from the previous checkpoint, with the regularizer applied only to old-task validation-like replay held out from gate fitting.",
+        "primary_tests": "PED, old-task and new-task balanced accuracy, calibration, and cross-task transfer. The decisive result is lower PED without sacrificing new-task learning, followed by held-out deletion faithfulness and explainer agreement.",
+        "why_distinct": "This is a prospective stability-plasticity intervention rather than another retrospective metric paper. It directly operationalizes CLEX's suggestion that replay buffers might preserve explanations while adding EEG-specific reliability constraints."
+      },
+      {
+        "priority": 2,
+        "name": "Offline reference and pathway decomposition",
+        "design": "Train a joint offline model on the union of all tasks with the same backbone, heads, optimizer budget and seeds. For every old-task checkpoint, compute immediate PED, final-to-offline map distance, and representation drift by encoder block. Repeat the joint-reference gate with at least three seeds and publish pass/fail outcomes.",
+        "primary_tests": "Separate three quantities: within-checkpoint split noise, immediate cross-checkpoint drift, and distance to offline joint training. Test whether EWC/DER++ reduce all three or only one. Relate map drift to layer-wise CKA or centered-kernel similarity and attention/feature changes.",
+        "why_distinct": "It resolves the main gap between REED-EEG's local transition estimator and the CLEX offline-alignment framework, while adding a mechanistic layer analysis."
+      },
+      {
+        "priority": 3,
+        "name": "Cross-session and perturbation robustness",
+        "design": "Use the two BCI sessions as an explicit temporal/session-forward evaluation instead of merging them in every analysis. Evaluate before/after checkpoints on a held-out session and on channel dropout, band-limited noise, phase-randomized surrogates and sensor-gain shifts. Preserve participant-level pairing.",
+        "primary_tests": "Assess whether lower PED predicts smaller degradation under realistic perturbations and whether the new method improves robustness. Include sensorimotor-relevant C3/C4 and mu/beta ERD/ERS reference maps as external evidence, with no claim that they are ground truth for every participant.",
+        "why_distinct": "It converts explanation stability into a deployment-relevant neuroscience outcome and addresses the current train/validation/test limitation where performance and PED use different participants."
+      },
+      {
+        "priority": 4,
+        "name": "Attribution triangulation",
+        "design": "Recompute a preregistered subset of transitions with spectral occlusion, Integrated Gradients or DeepLIFT, and gradient-times-input. Apply model randomization, label permutation and frozen-feature/random-head controls. Use map rank correlation, positive-mass JSD and held-out deletion as separate endpoints.",
+        "primary_tests": "Require the direction of method contrasts to replicate across at least two explainers and report cases of disagreement. Do not average incompatible attribution scales into a single score.",
+        "why_distinct": "It directly addresses EEG explanation method dependence and supports a stronger claim than the current single-instrument PED."
+      },
+      {
+        "priority": 5,
+        "name": "Complete order and participant sensitivity",
+        "design": "Run all six task permutations or predeclare a balanced subset covering each directed transition, with at least five independent seeds where feasible. Re-run reliability and faithfulness gates at each stage for the old task instead of only representative seed-42 checkpoints.",
+        "primary_tests": "Hierarchical mixed models or block bootstrap with order, seed and participant as explicit factors. Report gate pass rates and leave-one-participant-out sensitivity.",
+        "why_distinct": "It upgrades the evidence from a carefully controlled pilot matrix to a general benchmark suitable for a neuroscience journal."
+      }
+    ],
+    "new_figures": [
+      "Figure 1: causal study diagram showing task transition, explanation-preserving intervention, offline reference and cross-session/perturbation outcomes.",
+      "Figure 2: time-resolved channel-frequency PED heatmaps over the 0-4 s trial, separated into mu and beta bands and linked to motor-event timing.",
+      "Figure 3: four-way comparison of performance retention, PED, offline alignment and cross-session robustness for each method.",
+      "Figure 4: intervention dose-response curve showing explanation regularization strength versus old-task PED, new-task performance and robustness.",
+      "Figure 5: explainer agreement and sanity-check panel, including deletion curves, randomization controls and physiological reference alignment.",
+      "Figure 6: block-level representation drift across the four plastic CBraMod blocks, connected to channel-frequency map drift.",
+      "Supplementary Figure S1: all six task orders, participant-level trajectories and leave-one-participant-out analyses."
+    ]
+  },
+  "recommendation": {
+    "journal_direction": "The most defensible Q1-neuroscience extension is a mechanism-and-intervention paper on controllable explanation drift in EEG foundation models. The minimum viable extension is the reliance-preserving method plus offline reference, cross-session evaluation, independent explainer and external motor-physiology control. A paper that only adds more seeds or another table will remain too close to the current conference diagnostic study.",
+    "proposed_title": "Controlling Explanation Drift in Continual EEG Foundation Models: Reliability-Gated Reliance Preservation Across Tasks and Sessions",
+    "proposed_rqs": [
+      "RQ1: Does a reliability-gated reliance-preserving objective reduce old-task channel-frequency drift while retaining new-task plasticity?",
+      "RQ2: Does immediate PED predict deviation from joint offline training and robustness to session, channel and spectral perturbations?",
+      "RQ3: Are the direction and magnitude of drift reproducible across attribution methods, task orders and independent session-level motor-physiology references?"
+    ],
+    "go_no_go": "Do not start full journal-scale training until the offline reference gate and a small 3-seed intervention pilot show that the new method changes PED in the predicted direction without a new-task balanced-accuracy penalty greater than the predeclared tolerance. If the intervention fails, pivot to a measurement paper centered on cross-session validity and the limits of PED rather than claiming controllable drift.",
+    "minimal_experiment_order": [
+      "Run 3-seed pilot for Sequential, EWC, DER++ and reliance-preserving EWC on BCI <- High-Gamma with the existing fixed validation IDs.",
+      "Train matched joint offline references and repeat the strict gate at 3 seeds.",
+      "Add BCI session-forward test and channel/band perturbation test using the same checkpoints.",
+      "Recompute 1-2 transitions with DeepLIFT or Integrated Gradients and randomization controls.",
+      "Only after the pilot passes, expand to all task orders and participant sensitivity analyses."
+    ]
+  },
+  "risks": [
+    "The intervention may reduce PED by suppressing useful plasticity and harm new-task accuracy. This would be a negative but publishable stability-plasticity result if planned in advance, provided the manuscript does not market the method as universally better.",
+    "The current High-Gamma faithfulness margin is approximately 0.10 percentage points above its control threshold, so small preprocessing or sample changes could reverse eligibility. Repeat gates and report pass rates rather than treating one gate as permanent.",
+    "The two BCI validation participants and four High-Gamma validation participants are too few for strong population neuroscience claims. Expanding validation participants, using hierarchical uncertainty and separating participant from transition units are necessary.",
+    "Spectral zeroing can create out-of-distribution signals. Include phase-preserving band attenuation, inpainting or spectrally matched surrogate controls before interpreting deletion as causal evidence.",
+    "An offline joint model is not a biological ground truth. It is a computational reference. External ERD/ERS or sensorimotor maps are also imperfect and should be presented as alignment evidence, not truth labels.",
+    "CBraMod pretraining may include overlapping public EEG cohorts or related recordings. Audit the pretrained corpus and explicitly label any possible dataset overlap before claiming external generalization.",
+    "The 30% overlap objective is a manuscript-similarity constraint, not a scientific guarantee. Reuse of the same backbone, datasets and baseline necessarily creates some overlap. The extension must have a distinct primary question, intervention, outcomes, figures and independently written text, and the final similarity report should be run against the submitted target version.",
+    "EvoBrain is a recent preprint and its final peer-reviewed status or experimental details may change. Verify the version and cite it as a preprint until the record is confirmed.",
+    "[uncertain] The exact current quartile classification of each target journal depends on the ranking system and year.",
+    "[uncertain] The final publication status and exact experimental overlap of the 2026 EvoBrain preprint should be rechecked at submission.",
+    "[uncertain] The accessible literature does not establish a single accepted external ground truth for EEG channel-frequency explanations."
+  ],
+  "uncertain": [
+    "risks"
+  ]
+}

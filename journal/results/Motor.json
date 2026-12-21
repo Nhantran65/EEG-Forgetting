@@ -1,0 +1,241 @@
+{
+  "question": "Which journal-level extension would test whether the current REED-EEG finding is a general neurophysiological phenomenon rather than a property of one continual-learning matrix? The extension should separate motor imagery (MI) from motor execution (ME), test literature-supported contralateral sensorimotor and mu/beta expectations, include time-resolved channel-frequency reliance, and quantify artifact and explanation-method controls. It should introduce new primary questions and data so that the journal paper is materially distinct from the current conference-style paper. A text-overlap target below 30% can be planned, but no publisher accepts a universal percentage guarantee. The prior paper must be cited and the submission must disclose the relationship.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Motor imagery activates primary sensorimotor area in humans",
+      "authors": "Pfurtscheller and Neuper",
+      "year": 1997,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9469657/",
+      "publication_status": "Peer-reviewed Neuroscience Letters article, published 1997, DOI 10.1016/S0304-3940(97)00889-6.",
+      "supported_finding": "Unilateral hand motor imagery produced a short-lasting, localized EEG change over primary sensorimotor areas, with Rolandic mu and beta rhythms used as the physiological signal.",
+      "limitations": "Small early EEG study and a controlled hand-imagery paradigm. It supports a directional physiological hypothesis, not a universal channel-by-band map or a claim that imagery and execution are identical.",
+      "extension_use": "Define a preregistered sensorimotor-region and mu/beta lateralization hypothesis for held-out participants. Treat it as a validity criterion for model reliance, not as a ground-truth source localization map."
+    },
+    {
+      "id": "S2",
+      "title": "Mu and beta rhythm topographies during motor imagery and actual movements",
+      "authors": "McFarland, Miner, Vaughan, and Wolpaw",
+      "year": 2000,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10791681/",
+      "publication_status": "Peer-reviewed Brain Topography article, published 2000, DOI 10.1023/A:1023437823106.",
+      "supported_finding": "In 33 adults with 64 EEG channels, both movement and imagery showed mu and beta desynchronization. The mu pattern was bilateral over sensorimotor cortex, beta peaked near the vertex, and imagery was not simply an attenuated copy of movement.",
+      "limitations": "The study used untrained participants and an early spectral/topographic analysis. Its bilateral and vertex patterns should not be converted into a hard electrode-level expectation for every modern montage.",
+      "extension_use": "Make MI-versus-ME difference a primary endpoint. Test whether CBraMod reliance changes in magnitude, laterality, or band after adaptation while preserving the shared sensorimotor signature."
+    },
+    {
+      "id": "S3",
+      "title": "Movement imagery-related lateralization of event-related (de)synchronization: motor-imagery duration effects",
+      "authors": "Nam, Jeon, Kim, Lee, and Park",
+      "year": 2011,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20800538/",
+      "publication_status": "Peer-reviewed Clinical Neurophysiology article, published 2011, DOI 10.1016/j.clinph.2010.08.002.",
+      "supported_finding": "In a 16-electrode study, imagery duration influenced lateralization of mu ERD, beta ERD, and beta ERS, while mu ERS was less affected. The result directly motivates time-window sensitivity analyses.",
+      "limitations": "Only 12 participants and a restricted montage were used. Duration effects may interact with cue timing, task proficiency, and window selection.",
+      "extension_use": "Replace the current single four-second occlusion map with a preregistered channel x band x time tensor using one-second or overlapping windows. Report whether PED is concentrated in early preparation, sustained imagery/execution, or post-event beta rebound."
+    },
+    {
+      "id": "S4",
+      "title": "On the equivalence of executed and imagined movements: Evidence from lateralized motor and nonmotor potentials",
+      "authors": "Miller, Blakemore, and colleagues",
+      "year": 2009,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6871077/",
+      "publication_status": "Peer-reviewed Human Brain Mapping article, published 2009, openly available in PMC.",
+      "supported_finding": "EEG during a priming paradigm showed comparable lateralized preparatory components for execution and imagination, including motor-related and cognitive components. The study supports shared preparation with possible quantitative differences.",
+      "limitations": "The experiment focused on preparatory potentials and a finger-movement priming design. It does not establish that time-frequency reliance or post-adaptation explanations should be identical.",
+      "extension_use": "Use an execution-versus-imagery transfer contrast. A shared lateralized preparation map with condition-specific frontal or beta effects is a more precise journal hypothesis than a binary claim of equivalence."
+    },
+    {
+      "id": "S5",
+      "title": "Frontal brain areas are more involved during motor imagery than during motor execution/preparation of a response sequence",
+      "authors": "van der Lubbe, Sobierajewicz, Jongsma, Verwey, and Przekoracka-Krawczyk",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33647383/",
+      "publication_status": "Peer-reviewed International Journal of Psychophysiology article, published 2021, DOI 10.1016/j.ijpsycho.2021.02.020.",
+      "supported_finding": "In an EEG sequence-production paradigm, motor imagery had greater frontal theta, while motor execution had a stronger sensorimotor beta decrease. This supports a condition-specific time-frequency hypothesis rather than a simple shared-map model.",
+      "limitations": "The task involved prepared finger sequences and a particular timing structure. The frontal-theta result may reflect effort, inhibition, or task demands and is not a direct source-localization claim.",
+      "extension_use": "Add frontal-theta and sensorimotor-beta ROIs to the external validation. Test whether continual adaptation increases reliance on frontal control during MI or shifts execution toward a sensorimotor beta signature."
+    },
+    {
+      "id": "S6",
+      "title": "Sources of independent mu components reveal different brain areas involved in motor imagery, motor execution, and movement observation",
+      "authors": "Brain Research study",
+      "year": 2022,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0006899322002992",
+      "publication_status": "Peer-reviewed Brain Research article, 2022, DOI 10.1016/j.brainres.2022.148075.",
+      "supported_finding": "When MI, ME, and movement observation were recorded in the same runs, independent mu components were associated with somewhat different sensorimotor topographies. The paper also warns that a single ICA decomposition can be dominated by the condition with larger variance.",
+      "limitations": "ICA component locations are not identical to causal cortical sources, and the result depends on decomposition strategy and condition variance.",
+      "extension_use": "Avoid presenting one group heatmap as a source map. Add condition-balanced decomposition or source-free sensorimotor ROIs, and report whether PED survives alternative references and condition-balanced normalization."
+    },
+    {
+      "id": "S7",
+      "title": "Neural correlates of motor imagery and execution in real-world dynamic behavior: evidence for similarities and differences",
+      "authors": "Mustile and colleagues",
+      "year": 2024,
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2024.1412307/full",
+      "publication_status": "Peer-reviewed Frontiers in Human Neuroscience article, published 2024.",
+      "supported_finding": "In 24 participants doing actual walking, imagined walking, or mental counting, imagery and execution shared alpha/beta modulation whereas mental counting did not show the same correspondence. Imagery also showed more distributed activity, motivating a non-motor cognitive control condition.",
+      "limitations": "The study used mobile EEG and walking, so its motion environment differs from seated MI benchmarks. It does not test continual adaptation or deep-model explanations.",
+      "extension_use": "Include a mental-counting or cue-only negative control where available, and use it to test whether model reliance changes reflect motor content rather than generic task engagement."
+    },
+    {
+      "id": "S8",
+      "title": "EEG Motor Movement/Imagery Dataset",
+      "authors": "Schalk and colleagues, PhysioNet",
+      "year": 2009,
+      "url": "https://physionet.org/content/eegmmidb/1.0.0/",
+      "publication_status": "Public PhysioNet dataset, version 1.0.0, DOI 10.13026/C28G6P. The dataset page requires citing Schalk et al. 2004 on BCI2000 as well.",
+      "supported_finding": "The resource contains 64-channel EEG from 109 volunteers, 160 Hz sampling, baseline runs, and three repetitions each of unilateral and bilateral motor execution and motor imagery tasks. Event codes are interpreted by run number.",
+      "limitations": "It is a public legacy dataset with heterogeneous recording quality, no synchronized surface EMG in the standard release, and four subjects with nonstandard files in the current repository audit. Execution data carry movement-artifact risk. A 2024 curation removed six anomalous subjects, yielding 103 subjects.",
+      "extension_use": "This is the highest-value external, no-new-recruitment extension. Run a new 64-channel, subject-disjoint, MI-versus-ME continual protocol using the six execution runs and six imagery runs. Do not recycle the prior imagery-only PhysioNet audit as the journal result. Pin a fresh manifest and report both the original 109 and curated 103 cohorts as sensitivity analyses."
+    },
+    {
+      "id": "S9",
+      "title": "Increasing accessibility to a large brain-computer interface dataset: Curation of PhysioNet EEG motor movement/imagery dataset for decoding and classification",
+      "authors": "Kumar and colleagues",
+      "year": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10998040/",
+      "publication_status": "Peer-reviewed Data in Brief article, published 2024, with an open curated dataset and DOI-linked source.",
+      "supported_finding": "The curation reports 103 retained participants after dropping six anomalous subjects, with four MI and four ME task classes, 64 electrodes, 160 Hz, and 14 run files per subject. It explicitly positions the data for transfer and cross-subject decoding.",
+      "limitations": "The curation improves accessibility but does not add EMG or prove that all retained trials are free of subtle movement. It is a data resource rather than a neuroscience mechanism paper.",
+      "extension_use": "Use the curation as the primary external replication snapshot, with checksum and subject IDs frozen. Include the six excluded subjects only as a documented robustness check, never silently merge versions."
+    },
+    {
+      "id": "S10",
+      "title": "Review of the BCI Competition IV: Data set 2b session-to-session transfer under presence of eye artifacts",
+      "authors": "Tangermann and colleagues",
+      "year": 2012,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3396284/",
+      "publication_status": "Peer-reviewed Frontiers in Neuroscience review and dataset description, published 2012.",
+      "supported_finding": "BCI IV-2b contains nine participants, five recording sessions on different days, three bipolar EEG channels (C3, Cz, C4), three EOG channels, and explicit eye-movement calibration blocks. The dataset was designed around session transfer and ocular-artifact stress.",
+      "limitations": "Only nine subjects and three EEG channels limit spatial maps. Some EOG blocks are missing because of technical problems, and the paradigm is MI only.",
+      "extension_use": "Use BCI IV-2b as an artifact/session-transfer replication, not as the main spatial-neuroscience cohort. Compare raw, EOG-regressed, and ICA-cleaned maps, and report whether PED and lateralization conclusions survive session shifts."
+    },
+    {
+      "id": "S11",
+      "title": "On the interpretation of weight vectors of linear models in multivariate neuroimaging",
+      "authors": "Haufe and colleagues",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24239590/",
+      "publication_status": "Peer-reviewed NeuroImage article, published 2014, DOI 10.1016/j.neuroimage.2013.10.067.",
+      "supported_finding": "Backward-model weights can be neurophysiologically misleading because correlated measurements can receive nonzero weights without being the origin of the signal. Forward activation patterns are more interpretable for spatial claims.",
+      "limitations": "The formal remedy is clearest for linear models, whereas CBraMod is nonlinear and the current study uses intervention effects rather than classifier weights.",
+      "extension_use": "Add a linear forward-model or covariance-aware sensor pattern baseline. Require any claim about sensorimotor localization to agree with occlusion effects, forward patterns, and predefined ROIs."
+    },
+    {
+      "id": "S12",
+      "title": "Sanity Checks for Saliency Maps",
+      "authors": "Adebayo and colleagues",
+      "year": 2018,
+      "url": "https://proceedings.neurips.cc/paper/2018/hash/294a8ed24b1ad22ec2e7efea049b8737-Abstract.html",
+      "publication_status": "Peer-reviewed NeurIPS 2018 paper.",
+      "supported_finding": "Visual saliency can be independent of the learned model or data-generating process. The paper proposes model- and data-randomization sanity checks before interpreting explanations.",
+      "limitations": "Randomization tests are not sufficient faithfulness tests, and later work debates how to rank explanation methods with them. They should be used as binary sanity checks alongside deletion and stability tests.",
+      "extension_use": "Add label permutation, head randomization, frozen-backbone randomization, channel permutation, and time-shuffle controls. A valid PED result should disappear or change predictably in these negative controls."
+    },
+    {
+      "id": "S13",
+      "title": "Non-invasive detection of high gamma band activity during motor imagery",
+      "authors": "Muthukumaraswamy and colleagues",
+      "year": 2014,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4199322/",
+      "publication_status": "Peer-reviewed study available in PMC, published 2014.",
+      "supported_finding": "High-frequency EEG during imagery is strongly vulnerable to EMG because muscle activity overlaps the high-gamma range and can exceed cortical high-gamma power by orders of magnitude. Removing contaminated trials does not rule out systematic stimulus-locked EMG/EOG artifacts.",
+      "limitations": "The paper focuses on high-gamma analysis and does not directly test CBraMod or the 0.5–40 Hz bands used in REED-EEG. The artifact lesson still applies to any scalp EEG interpretation involving movement.",
+      "extension_use": "Do not claim that 30-40 Hz reliance is cortical without EMG controls. For a definitive journal version, collect synchronized forearm EMG and EOG in a new cohort or explicitly restrict claims to sensor-level model response and add an artifact-limited public replication."
+    },
+    {
+      "id": "S14",
+      "title": "CBraMod: A Criss-Cross Brain Foundation Model for EEG Decoding",
+      "authors": "Wang and colleagues",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2412.07236",
+      "publication_status": "ICLR 2025 paper and public implementation. The arXiv page describes the pretraining and downstream evaluation.",
+      "supported_finding": "CBraMod is pretrained by masked reconstruction on the Temple University Hospital EEG Corpus (TUEG), reported as 69,652 recordings from 14,987 subjects and 27,062 hours. It is evaluated on multiple downstream BCI datasets, and its design accepts varying channel formats.",
+      "limitations": "The public paper does not prove that every downstream benchmark is absent from the pretraining corpus at the subject or recording level. Pretraining-data audit and exact checkpoint lineage remain necessary before calling the external cohort independent.",
+      "extension_use": "Run an explicit contamination audit. Search checkpoint/repository metadata for PhysioNet and BCI IV identifiers, disclose what is known, and include a supervised-from-scratch CBraMod-architecture control. Treat pretrained results as a separate condition, not the only evidence."
+    }
+  ],
+  "synthesis": "The current REED-EEG paper establishes a measurement protocol and a continual-learning dissociation on one CBraMod matrix: old-task performance can improve while positive channel-frequency reliance changes, and EWC/DER++ reduce PED relative to sequential fine-tuning. A Q1 neuroscience extension needs a different scientific center of gravity. The strongest center is neurophysiological validity under a motor-mode transfer: does the drift remain when the old task is motor imagery and the new task is motor execution, or vice versa, and does the model's reliance continue to respect known sensorimotor lateralization and mu/beta timing?\\n\\nThe literature supports three bounded predictions. First, MI and ME share a sensorimotor component but are not identical. McFarland et al. found that imagery was not merely an attenuated version of movement, while the preparatory EEG study found shared lateralized components. Second, MI and ME can differ in time-frequency emphasis. The 2021 sequence study reported greater frontal theta during MI and stronger sensorimotor beta suppression during ME, and the duration study shows that lateralization depends on the analyzed interval. Third, explanations need independent validation. Haufe warns that model parameters are not automatically physiological origins, Adebayo recommends model/data randomization checks, and the high-gamma literature warns about EMG. Therefore the journal paper should measure a three-way construct: predictive retention, intervention-based model reliance, and literature-constrained physiological validity.\\n\\nThe most useful no-new-recruitment cohort is EEGMMIDB. It supplies 103 curated participants, 64 channels, and paired execution and imagery runs, which is a much stronger sample-size and paradigm test than the current two BCI and four High-Gamma validation participants. The repository already has the raw files and a 64-channel CBraMod reproduction path, but its existing PhysioNet analysis is imagery-only and failed the old attribution gate. The new journal result must be a fresh, execution-plus-imagery, time-resolved analysis with a new frozen manifest, not a repackaged old audit. BCI IV-2b is a valuable secondary replication because its five sessions and EOG calibration explicitly stress session transfer and ocular artifacts, but its nine participants and three EEG channels make it unsuitable as the main spatial cohort.\\n\\nThe central risk is that public execution data contain movement artifacts and that public imagery can contain covert muscle or ocular activity. The definitive design therefore adds synchronized EMG and EOG in a new small cohort. If recruitment is impossible, the paper should narrow its language to sensor-level model response, use BCI IV-2b EOG controls and extensive null controls, and avoid claims of cortical localization.\\n\\nA genuinely new journal contribution would be an externally validated, time-resolved, artifact-aware account of how continual adaptation changes motor-mode-specific reliance. It should not present the old 27-run result as a new main result. It can use the prior result as a preregistered internal replication or motivation, while the new external cohort and physiological validity endpoint carry the conclusion.",
+  "recommendation": {
+    "journal_story": "Proposed title: 'Neurophysiological validity of explanation drift in continual EEG learning: motor imagery, execution, and artifact-aware external validation.' The main claim should be conditional: continual adaptation can redistribute model reliance in ways that differ between MI and ME, and this redistribution can be quantified only after reliability, faithfulness, physiological lateralization, and artifact controls.",
+    "new_research_questions": [
+      "RQ1: Does old-task reliance drift generalize from the current BCI IV-2a/High-Gamma matrix to an external cohort containing paired motor imagery and motor execution recordings?",
+      "RQ2: Is drift asymmetric when adapting from MI to ME versus ME to MI, and is it concentrated in the preparation, sustained-task, or post-event windows?",
+      "RQ3: Do post-adaptation reliance maps retain literature-supported contralateral sensorimotor and mu/beta signatures, and do those signatures differ between MI and ME?",
+      "RQ4: Do EWC and DER++ preserve physiologically valid reliance, or do they merely reduce a map-distance metric?",
+      "RQ5: Do these conclusions survive EOG/EMG controls, time-shuffle, label-shuffle, channel-permutation, and explanation randomization controls?"
+    ],
+    "priority_experiments": [
+      {
+        "priority": 1,
+        "name": "External MI-ME continual matrix on EEGMMIDB",
+        "design": "Use the 103-subject curated EEGMMIDB snapshot as the primary new cohort, while retaining the 109-subject original snapshot as a sensitivity analysis. Use 64 channels, 160 Hz source data resampled to 200 Hz, subject-disjoint train/validation/test splits, and all six ME runs plus all six MI runs. The likely run mapping is ME 3/5/7/9/11/13 and MI 4/6/8/10/12/14, but verify every event mapping from the dataset manifest before execution. Train task-aware heads for matched unilateral and bilateral classes. Compare MI-to-ME and ME-to-MI sequences with three methods, at least three seeds, and immediate old-task PED transitions.",
+        "primary_endpoints": [
+          "test subject-balanced accuracy and F_rel",
+          "subject-level PED",
+          "time-resolved PED",
+          "contralateral-minus-ipsilateral lateralization index",
+          "mu/beta reliance mass and ERD alignment"
+        ],
+        "go_decision": "This is the minimum external extension worth writing as a journal paper. A null external replication is still informative if the physiological validity audit identifies why the original effect does not transfer."
+      },
+      {
+        "priority": 2,
+        "name": "Physiological validity layer",
+        "design": "Replace one four-second map with channel x band x time maps over cue/preparation, early task, late task, and post-task windows. Predefine sensorimotor ROIs and left-right electrode pairs. Compute a literature-locked lateralization score for left versus right movements, mu [8,13] Hz, beta [13,30] Hz, and frontal theta [4,8] Hz. Fit the normative sign or template only on training participants, then score held-out validation participants. Compare occlusion maps with ERD/ERS maps and a covariance-aware forward-pattern baseline.",
+        "figures": [
+          "condition-averaged ERD/ERS and reliance topographies",
+          "MI versus ME lateralization and frontal-theta/sensorimotor-beta effects",
+          "time-resolved PED tensor with preparation, task, and post-task panels"
+        ],
+        "go_decision": "Require this layer for a neuroscience venue. Without it, the extension remains mainly a continual-learning methods paper."
+      },
+      {
+        "priority": 3,
+        "name": "Artifact and explanation falsification",
+        "design": "Run raw, EOG-regressed, ICA-cleaned, and channel-drop conditions where metadata permit. Add time-shuffle, class-label permutation, spatial channel permutation, head randomization, frozen-backbone randomization, and size-matched random masks. For a definitive new cohort, record bilateral forearm EMG and EOG together with EEG and quantify EMG-EEG coherence and residual muscle prediction. Do not interpret 30-40 Hz effects as cortical without this control.",
+        "figures": [
+          "artifact-control forest plot for PED and lateralization",
+          "null-control calibration plot showing which effects disappear",
+          "EMG/EOG explained-variance and residual reliance panel"
+        ],
+        "go_decision": "Public-data controls support a cautious paper. A small new EEG+EMG+EOG cohort is the strongest route to a Q1 neuroscience claim."
+      },
+      {
+        "priority": 4,
+        "name": "Session and participant generalization",
+        "design": "Use BCI IV-2b as a secondary session-transfer cohort. Treat the five sessions as chronological domains, use EOG calibration blocks, and evaluate whether reliance drift predicts cross-session performance loss. Because only nine participants and three EEG channels are available, report this as a directional replication and artifact stress test, not the main spatial analysis.",
+        "go_decision": "Add if engineering time allows. It substantially improves the session-generalization story without becoming the primary evidence."
+      }
+    ],
+    "statistics": "Use participant-level estimates as the primary inferential unit. For the external cohort, fit a hierarchical model or paired block bootstrap with fixed effects for adaptation direction, method, motor mode, band, and time window and random intercepts for participant and run/order. Keep subjects disjoint across splits. Treat transition-cell Spearman values as descriptive. Prespecify one primary endpoint per RQ, correct multiplicity across time-frequency families, and report effect sizes with bootstrap intervals. Do not pool 103 participants as independent trials.",
+    "figures": [
+      "Figure 1: external MI/ME continual protocol, subject-disjoint split, physiological gate, and artifact-control branches.",
+      "Figure 2: condition and class ERD/ERS maps next to CBraMod occlusion-reliance maps, including left/right contralateral and ipsilateral ROIs.",
+      "Figure 3: time-resolved reliance drift before/after adaptation, with MI-to-ME and ME-to-MI panels.",
+      "Figure 4: subject-level predictive change versus PED versus lateralization-validity change, with hierarchical estimates rather than 21-cell-only scatter.",
+      "Figure 5: raw, EOG/ICA, and EMG-controlled artifact sensitivity, plus model/data randomization nulls.",
+      "Figure 6: external replication summary across EEGMMIDB, BCI IV-2a/High-Gamma internal data, and BCI IV-2b session transfer, with explicit eligibility and cohort sizes."
+    ],
+    "overlap_plan": "Make the new paper's primary results the external MI/ME cohort, time-resolved physiological validity, artifact controls, and hierarchical subject-level inference. Keep the prior paper's 27-run BCI IV-2a/High-Gamma/Sleep matrix as a cited internal benchmark and move its detailed Table II/old captions to a brief background or supplement. Write a new introduction, new hypotheses, new figures, and new discussion. A practical target is 20-25% text overlap after paraphrase, but the author must run the target journal's similarity check and disclose the prior manuscript; scientific overlap is judged by contribution, not a percentage alone.",
+    "fallback": "If no new EEG+EMG+EOG recording is possible, publish only the public-data external replication with BCI IV-2b EOG stress testing and state that sensor-level artifact controls cannot establish cortical origin. If EEGMMIDB fails the reliability or faithfulness gates again, report that failure as a measurement-generalization result and pivot to a method paper on gate calibration rather than selecting another cohort post hoc."
+  },
+  "risks": [
+    "The existing repository already ran an imagery-only PhysioNet-MI audit and found an attribution-gate failure. Reusing those numbers as the journal headline would look like repackaging and would not answer the new MI-versus-ME question.",
+    "The PhysioNet execution runs contain overt movement. Without EMG and careful temporal controls, a model may rely on muscle or movement artifacts. EEG-only execution results should be described as sensor-level responses.",
+    "CBraMod was pretrained on TUEG, a large clinical corpus, but the public paper does not provide a complete subject-level contamination audit for every downstream dataset. An independent-cohort claim must be qualified and checked against metadata.",
+    "A 64-channel external cohort requires a new head and a channel/configuration audit. A 22-channel projection makes comparison easier but weakens spatial coverage, so report both or justify one before the experiment.",
+    "Motor imagery performance and physiological signatures vary strongly by participant, limb dominance, imagery ability, cue timing, and session. Participant-level hierarchical inference and preregistered windows are essential.",
+    "Occlusion effects, ERD/ERS, and linear forward patterns answer different questions. Agreement increases confidence, but disagreement is scientifically meaningful and should not be forced into one composite score.",
+    "Scalp EEG does not support precise cortical localization. Avoid phrases such as the model moved to M1 or discovered a brain region unless an independent source-localization or multimodal measurement is added.",
+    "The 30% similarity threshold is not a universal journal rule. The submission must cite the earlier paper, disclose reused data or analyses, and show that the journal manuscript has a genuinely new hypothesis, dataset, endpoint, and contribution.",
+    "[uncertain] The exact pretraining inclusion or exclusion of PhysioNet EEGMMIDB at the individual-recording level is not publicly established by the CBraMod paper.",
+    "[uncertain] The proposed PhysioNet execution-run mapping should be checked against the downloaded annotations and frozen manifest before running experiments.",
+    "[uncertain] Exact Q1 rankings and NeuroImage submission policies are time- and index-dependent and require a separate venue-specific review.",
+    "[uncertain] A new EEG+EMG+EOG cohort size and ethics/consent requirements depend on local recruitment and institutional approval."
+  ],
+  "uncertain": [
+    "risks"
+  ]
+}

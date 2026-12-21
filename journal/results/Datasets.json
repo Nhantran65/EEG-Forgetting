@@ -1,0 +1,81 @@
+{
+  "question": "Which public, independent motor-EEG cohorts should extend REED-EEG beyond its current BCI IV-2a, High-Gamma, and Sleep-EDF matrix? The extension should test generalization across motor-imagery cohorts, repeated sessions, cue structures, montages, and motor execution versus imagery, while auditing CBraMod pretraining and benchmark overlap.",
+  "sources": [
+    {
+      "title": "BCI Competition IV official data-set page",
+      "year": 2008,
+      "url": "https://www.bbci.de/competition/iv/",
+      "finding": "The official page defines data set 2a as cued four-class imagery with 22 EEG and 3 EOG channels at 250 Hz from 9 subjects, and data set 2b as cued left/right imagery with 3 bipolar EEG and 3 EOG channels at 250 Hz from 9 subjects.",
+      "limitations": "This is a competition archive rather than a modern BIDS manifest and does not itself provide a complete machine-readable license statement. Data set 2a is already in this project. The 3-channel 2b montage changes the attribution problem.",
+      "publication_status": "Official competition archive and primary provider page"
+    },
+    {
+      "title": "MOABB dataset summary",
+      "year": 2026,
+      "url": "https://moabb.neurotechx.com/docs/dataset_summary.html",
+      "finding": "The maintained summary lists BNCI2014_001/BCI IV-2a as 9 subjects, 22 channels, 4 classes, 2 sessions and 6 runs; BNCI2014_002 as 14 subjects, 15 channels, right-hand/feet imagery, 1 session and 8 runs; and BNCI2014_004/BCI IV-2b as 9 subjects, 3 channels, 2 classes, 5 sessions and 1 run. It reports CC-BY-ND-4.0 entries for these BNCI records.",
+      "limitations": "MOABB is a loader and metadata normalization layer, not the original rights holder. Its metadata can change and must be pinned with the exact release and provider record. BNCI2014_002 is useful for run-wise robustness but its one-session design is weak for genuine longitudinal drift.",
+      "publication_status": "Open-source benchmark documentation"
+    },
+    {
+      "title": "EEG Motor Movement/Imagery Dataset v1.0.0, PhysioNet",
+      "year": 2009,
+      "url": "https://physionet.org/content/eegmmidb/1.0.0/",
+      "finding": "The record provides more than 1,500 recordings from 109 volunteers with 64 channels and run-specific event annotations. Each subject has 14 runs covering two baseline runs and three runs for each of four movement/imagery task families. PhysioNet supports motor-imagery classification, executed-versus-imagined comparisons, rest-versus-task analysis, and BCI signal-processing evaluation. Access is public under the Open Data Commons Attribution License v1.0.",
+      "limitations": "T1 and T2 have different meanings in unilateral-fist runs versus bilateral-hand/foot runs, so event codes must be mapped with run number. Channel indexing also needs auditing. MOABB notes that subjects 88, 92 and 100 have 128 Hz recordings while most have 160 Hz, requiring explicit resampling and QC. There are no separate acquisition days in the primary release, so this is better for execution-versus-imagery and run-wise transitions than day-level drift.",
+      "publication_status": "Official PhysioNet record, DOI 10.13026/C28G6P"
+    },
+    {
+      "title": "Lee et al. 2019 Motor Imagery / OpenBMI, NEMAR",
+      "year": 2019,
+      "url": "https://nemar.org/dataset/nm000338?v=v1.0.4",
+      "finding": "The record describes 54 healthy participants performing binary left/right hand grasping imagery across two sessions on different days, using 62 EEG plus 4 EMG channels at 1000 Hz. Each session has offline training and online test phases, with left/right event labels and a 0--4 s interval. Stable manifests and subject/session filtering are available.",
+      "limitations": "NEMAR currently labels this version GPL-3.0, while the original GigaDB deposit has separate terms and the OpenBMI software has its own GPL-3.0 license. Resolve terms for the exact version before redistribution. The binary task, visual cues, online feedback and EMG/EOG channels can create peripheral or phase leakage.",
+      "publication_status": "Public versioned NEMAR record; original peer-reviewed data paper is GigaScience 2019"
+    },
+    {
+      "title": "OpenBMI Toolbox and Dataset, GigaScience",
+      "year": 2019,
+      "url": "https://doi.org/10.1093/gigascience/giz002",
+      "finding": "The peer-reviewed data paper reports 54 participants and two same-subject sessions for motor imagery. C3/C4 show contralateral mu ERD/ERS patterns, and session-specific decoding accuracies quantify session variation. The associated public GigaDB record is https://gigadb.org/dataset/100542 with DOI 10.5524/100542.",
+      "limitations": "The paper is a dataset descriptor, not a continual-learning study. It includes multiple paradigms and auxiliary recordings, so only MI files should enter the extension. GigaDB terms state CC0 by default unless otherwise specified, while current NEMAR packaging states GPL-3.0, so cite and archive the exact provider/version.",
+      "publication_status": "Peer-reviewed GigaScience data descriptor with public GigaDB deposit"
+    },
+    {
+      "title": "Pan2023 cross-session motor imagery dataset, MOABB",
+      "year": 2023,
+      "url": "https://moabb.neurotechx.com/docs/generated/moabb.datasets.Pan2023.html",
+      "finding": "The documentation describes 14 healthy participants performing cued left/right imagery on two separate days. Each session has four blocks of 30 trials, 15 per class, separated by 5-minute breaks, giving 120 trials and 60 per class per session.",
+      "limitations": "Released files lose block boundaries, so MOABB exposes one run per session. The original provider record and license must be verified before freezing a manifest. The small young healthy cohort limits class-general conclusions.",
+      "publication_status": "Public benchmark loader linked to a 2023 dataset publication"
+    },
+    {
+      "title": "Cho2017 motor-imagery dataset, MOABB",
+      "year": 2017,
+      "url": "https://moabb.neurotechx.com/docs/generated/moabb.datasets.Cho2017.html",
+      "finding": "The record describes 52 participants, one session, 64 EEG channels at 512 Hz, binary left/right imagery, 100 trials per class and 3 s trials. It also includes questionnaires, EMG, electrode locations and non-task states, and is listed as CC0 1.0.",
+      "limitations": "One session cannot test day-to-day drift. Questionnaire, EMG and physiological covariates are useful confound controls but need a prespecified policy. This is a large external map-validation cohort, not a longitudinal continual-learning cohort.",
+      "publication_status": "Public benchmark record linked to the 2017 peer-reviewed dataset paper"
+    },
+    {
+      "title": "CBraMod: A Criss-Cross Brain Foundation Model for EEG Decoding, ICLR 2025",
+      "year": 2025,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/bbbd6d915cb90be21c1254a82d45cedd-Paper-Conference.pdf",
+      "finding": "CBraMod is pretrained on TUEG after filtering to 19 common channels and retains 1,109,545 30-second samples spanning more than 9,000 hours. Its downstream table includes PhysioNet-MI and SHU-MI for motor imagery, but not OpenBMI, Pan2023, Cho2017 or BNCI2014_002.",
+      "limitations": "The paper does not prove participant-level disjointness between TUEG and every candidate. A journal extension should pin the checkpoint hash, list pretraining and prior downstream datasets, and audit names, hashes, session IDs and available metadata before claiming independence.",
+      "publication_status": "Peer-reviewed ICLR 2025 paper and official pretrained-model provenance"
+    }
+  ],
+  "synthesis": "OpenBMI is the strongest independent extension because it has 54 participants, two days, 62 EEG channels, explicit 0--4 s cue windows, matched offline/online phases and auxiliary EMG. It can test whether the BCI--High-Gamma performance/PED dissociation survives a larger binary cross-session cohort. Pan2023 is a useful second replication with two days and four randomized blocks per session, but block labels are missing and the cohort has 14 participants. BCI IV-2b adds five sessions and a clean official protocol, but its 3-channel montage makes the current 22-channel map non-comparable. PhysioNet is ideal for executed-versus-imagined contrasts and has 109 subjects with many runs, but labels are run-dependent, sampling rates vary, and there are no distinct acquisition days. Cho2017 is a large static external cohort for reliability and nuisance controls, not longitudinal PED. BNCI2014_002 offers 14 participants and eight runs, but should be treated as run-wise robustness because MOABB reports one session. CBraMod's paper confirms TUEG pretraining and lists PhysioNet-MI and SHU-MI as downstream benchmarks. OpenBMI, Pan2023, Cho2017 and BNCI2014_002 are not in that downstream table, but this is not proof of zero participant overlap. Freeze source versions and perform an overlap audit before calling a cohort independent.",
+  "recommendation": "Use a three-part extension. First, make OpenBMI the primary replication: train or adapt on session 1 and evaluate session 2, then reverse the direction. Keep the existing margin, signed channel--frequency occlusion, reliability/faithfulness gates and subject-level split-adjusted PED. Add offline-versus-online phase, EMG/EOG artifact controls and a central-motor montage harmonized to the current 22 channels, with a full-62-channel sensitivity analysis. Second, use BCI IV-2b or Pan2023 as a stress arm. For 2b, analyze five sessions as ordered stages and restrict maps to homologous C3/Cz/C4. For Pan2023, use two days as the replication and treat blocks as sensitivity only because released boundaries are absent. Third, use PhysioNet runs for an execution-versus-imagery contrast with run-aware labels, and Cho2017 for large one-session map validation. The decisive journal result is a hierarchical meta-analysis across datasets testing whether performance--PED dissociation has a consistent sign after dataset, session, method and subject effects. New figures should include a provenance/overlap diagram, cross-session subject-level PED plot, execution-versus-imagery contrast map, leave-one-dataset-out forest plot, and montage sensitivity panel. The minimum fallback is OpenBMI alone plus pretrained versus randomly initialized and frozen versus fine-tuned CBraMod controls.",
+  "risks": [
+    "The 30% overlap target is a manuscript constraint, not a scientific guarantee. OpenBMI licensing differs between current NEMAR packaging and original GigaDB terms and must be resolved. NEMAR and MOABB records are versioned. Online feedback, EMG/EOG leakage, cue timing, class balance and montage differences can create apparent drift. Do not pool PED across incompatible channel spaces without a homologous registry or source-space method. PhysioNet's run-dependent labels and mixed sampling rates require row-level audit. A null OpenBMI replication would narrow the claim to the current matrix. If participant disjointness cannot be demonstrated, report the result as robustness and include a no-pretraining control.",
+    "[uncertain] Exact original license attached to current OpenBMI files after NEMAR repackaging",
+    "[uncertain] Participant-level overlap between TUEG pretraining and each proposed holdout cohort",
+    "[uncertain] Original provider metadata and licensing for Pan2023 beyond MOABB documentation",
+    "[uncertain] Whether BCI IV-2b and BNCI2014_002 can be harmonized without changing attribution semantics"
+  ],
+  "uncertain": [
+    "risks"
+  ]
+}

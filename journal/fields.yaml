@@ -1,0 +1,13 @@
+fields:
+  evidence:
+    - name: question
+      description: Scope relative to papers/01_PAPER_MAP.md. Use web searches and open primary sources. Write only the assigned JSON. Prefix the validation command with PATH="$PWD/.venv/bin:$PATH" for Python.
+    - name: sources
+      description: At least five specific references with title, year, direct URL, exact supported finding, limitations and publication status. No fabricated metadata.
+    - name: synthesis
+      description: Critical comparative analysis with source pointers.
+    - name: recommendation
+      description: Specific feasible decisions or design, testable contrasts and fallback.
+    - name: risks
+      description: Key caveats and what would change the recommendation.
+uncertain: []
