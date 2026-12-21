@@ -1,0 +1,7 @@
+# Internal analysis note · 2026-12-21
+
+Written after the five-record PSG-IPA exploratory audit and before inspecting numerical Dreem labels. This is a local analysis decision, not a public preregistration. Use public DOD-H (25) and DOD-O (55) scorer files at Dreem evaluation commit 1e4c142d84634b60898845243b01b81d7eb4acec. Keep the cohorts separate. Use adjacent epochs scored 0–4 by all five scorers, no bridging missing labels. Give records equal weight.
+
+1. Estimate per-record excess transitions per 100 edges from independent draws from adjacent vote distributions minus the mean of actual same-observer transitions. Expect positive mean in each cohort. Compare to the lower bound (total variation) and upper bound from the marginals. Report record bootstrap intervals (10,000, seed 20261221), signs, and sensitivity using distinct observers.
+2. More demanding prediction test. Hold out each scorer in turn. On the other four, predict whether the held-out observer changes stage using (a) same-observer switch fraction, (b) independent marginal product, (c) total variation. Compare per-record mean Brier losses averaged across held-out observers. Primary paired comparison (a) minus (b), expecting lower for (a). Report even if reversed. A switch is any label change, not an arousal. No model fitting or checkpoint selection.
+3. Report per cohort and limitations. This tests information lost by marginalization, not whether existing staging systems use a particular product rule. People, scorers and clinical context cannot be inferred from filenames.
