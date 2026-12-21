@@ -1,6 +1,10 @@
-# Từ REED-EEG đến một nghiên cứu về tín hiệu vận động
+# REED-EEG · Hai hướng nghiên cứu journal
 
-[Tải artifact HTML tương tác](https://raw.githubusercontent.com/Nhantran65/EEG-Forgetting/master/journal/artifact.html) · Lưu file rồi mở bằng trình duyệt để xem ngoại tuyến và chuyển giữa tám chỉ số pilot. Nếu repo yêu cầu đăng nhập, mở [artifact.html](artifact.html) trên GitHub và chọn **Download raw file**.
+[Motor EEG](#motor-eeg) · [Sleep EEG, kết quả đa chuyên gia và xếp hạng JUFO](sleep/README.md)
+
+[Tải artifact HTML tương tác](https://raw.githubusercontent.com/Nhantran65/EEG-Forgetting/master/journal/artifact.html) · Lưu file rồi mở bằng trình duyệt để xem ngoại tuyến và chuyển giữa tám chỉ số pilot vận động. Chọn **Sleep** ở đầu trang để đọc phân tích giấc ngủ. Nếu repo yêu cầu đăng nhập, mở [artifact.html](artifact.html) trên GitHub và chọn **Download raw file**.
+
+## Motor EEG
 
 **Khuyến nghị.** Nếu dùng dữ liệu công khai, ưu tiên **NeuroImage** với câu hỏi liệu tăng độ nhạy của decoder với bất đối xứng beta trung tâm sau học vận động thực có dự báo phân biệt tưởng tượng tay trái/phải ở ngày ghi khác hay không. Nếu có thể thu EEG mới, ưu tiên [thí nghiệm đảo cue](05_NEUROSCIENCE_STUDY.md) cho **The Journal of Neuroscience**. Chưa có cơ sở hứa hẹn kết quả hay chấp nhận bài.
 
